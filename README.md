@@ -214,4 +214,4 @@ uv run ruff format --check
 
 ## License
 
-GNU General Public License v3 (GPLv3)
+MIT, see [LICENSE](LICENSE).

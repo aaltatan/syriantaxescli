@@ -24,7 +24,7 @@ The package is called `syriantaxescli`, and the command it installs is `sytax`.
 
 ```text
 $ sytax --version
-sytax 0.2.1
+sytax 0.2.2
 ```
 
 ## Shell completion
